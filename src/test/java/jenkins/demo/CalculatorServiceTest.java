@@ -1,4 +1,4 @@
-package in.coderarmy.jenkinsSpringDemo;
+package jenkins.demo;
 
 import org.junit.jupiter.api.Test;
 
