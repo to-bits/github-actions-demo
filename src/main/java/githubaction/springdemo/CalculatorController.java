@@ -1,4 +1,4 @@
-package jenkins.demo;
+package githubaction.springdemo;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -40,6 +40,18 @@ public class CalculatorController {
         return Map.of(
                 "result",
                 calculatorService.add(a, b)
+        );
+    }
+
+    @GetMapping("/multiply")
+    public Map<String, Integer> multiply(
+            @RequestParam int a,
+            @RequestParam int b
+    ) {
+
+        return Map.of(
+                "result",
+                calculatorService.multiply(a, b)
         );
     }
 }
