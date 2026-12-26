@@ -1,4 +1,4 @@
-package jenkins.demo;
+package githubaction.springdemo;
 import org.springframework.stereotype.Service;
 
 @Service
